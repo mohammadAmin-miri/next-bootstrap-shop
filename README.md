@@ -1,5 +1,10 @@
 🌐 **زبان پروژه:** **نسخه فارسی (شاخه فعلی)** | [🇬🇧 English Version (Main Branch)](https://github.com/mohammadAmin-miri/next-bootstrap-shop/tree/main)
 
+## 🌐 Live Demo
+
+* **Online Storefront:** [https://digistore-next-shop.netlify.app](https://digistore-next-shop.netlify.app)
+
+
 # 🛒 دیجی‌استور | فروشگاه اینترنتی تجهیزات برنامه‌نویسی
 
 > یک نمونه‌کار حرفه‌ای فروشگاهی توسعه‌یافته با **Next.js (App Router)**، **TypeScript** و **Bootstrap 5 (RTL)**.
