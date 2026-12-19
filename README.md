@@ -8,6 +8,10 @@
 [![Bootstrap 5](https://img.shields.io/badge/Bootstrap-5.3-purple?style=flat-square&logo=bootstrap)](https://getbootstrap.com/)
 [![JSON Server](https://img.shields.io/badge/Mock_API-JSON_Server-orange?style=flat-square)](https://github.com/typicode/json-server)
 
+## 🌐 Live Demo
+
+* **Online Storefront:** [https://digistore-next-shop.netlify.app](https://digistore-next-shop.netlify.app)
+
 ## ✨ Key Features
 
 * **Modern Next.js Architecture:** Leverages **Server Components** for initial data fetching and SEO metadata, combined with interactive **Client Components** for catalog filtering and cart state.
