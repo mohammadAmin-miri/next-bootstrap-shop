@@ -2,7 +2,7 @@
 
 ## 🌐 Live Demo
 
-* **Online Storefront:** [https://digistore-next-shop.netlify.app](https://digistore-next-shop.netlify.app)
+* **Online Storefront:** [https://p.viracraft.ir/next-bootstrap-shop/](https://p.viracraft.ir/next-bootstrap-shop/)
 
 
 # 🛒 دیجی‌استور | فروشگاه اینترنتی تجهیزات برنامه‌نویسی
