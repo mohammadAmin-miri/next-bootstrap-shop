@@ -12,6 +12,12 @@
 
 * **Online Storefront:** [https://p.viracraft.ir/next-bootstrap-shop/](https://p.viracraft.ir/next-bootstrap-shop/)
 
+## 📸 Screenshots
+
+| Desktop View | Mobile View |
+| :---: | :---: |
+| ![DigiStore Desktop View](./docs/screenshots/next-bootstrap-shop-desktop.png) | <img src="./docs/screenshots/next-bootstrap-shop-mobile.png" alt="DigiStore Mobile View" width="260" /> |
+
 ## ✨ Key Features
 
 * **Modern Next.js Architecture:** Leverages **Server Components** for initial data fetching and SEO metadata, combined with interactive **Client Components** for catalog filtering and cart state.
